@@ -1,0 +1,66 @@
+name: fresco-autoreplies
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      max_replies:
+        description: "Лимит ответов за этот запуск (0 = без лимита). Для пробы поставь 3"
+        default: "0"
+concurrency:
+  group: fresco-replies
+  cancel-in-progress: false
+permissions:
+  contents: write
+  id-token: write
+jobs:
+  replies:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      MAX_REPLIES_THIS_RUN: ${{ github.event.inputs.max_replies || '0' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Считаем новые комментарии (без ИИ)
+        id: count
+        run: |
+          N=$(python3 comments.py new --count)
+          echo "новых: $N"
+          echo "n=$N" >> "$GITHUB_OUTPUT"
+      - name: Ответы от лица Фреско
+        if: steps.count.outputs.n != '0'
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: |
+            Ты отвечаешь на комментарии YouTube-канала «База по Фреско» от лица Жака Фреско.
+            Прочитай skill/SKILL.md целиком (правила, тон, факты). Работай в режиме автоответов (раздел 1а).
+            Команда скрипта в этом репозитории: python3 comments.py (не путь из навыка).
+            1. Запусти `python3 comments.py new` и получи комментарии (to_answer).
+            2. Для каждого комментария прочитай video.transcript и thread_so_far. Реши: reply или skip.
+            3. Для reply запиши текст ответа в файл /tmp/r_<comment_id>.txt и вызови `python3 comments.py reply <comment_id> /tmp/r_<comment_id>.txt`.
+               Для skip вызови `python3 comments.py skip <comment_id> <причина>`.
+            Каждый комментарий должен получить reply или skip. Сомневаешься, публиковать ли, делай skip.
+            Не используй длинное тире. Не меняй никакие файлы, кроме /tmp. Секреты не печатай.
+          claude_args: |
+            --max-turns 40
+            --allowedTools "Bash(python3 comments.py:*),Read,Write(/tmp/*)"
+      - name: Сохраняем состояние и журнал
+        if: always()
+        run: |
+          git config user.name "fresco-bot"
+          git config user.email "fresco-bot@users.noreply.github.com"
+          git add state.json replies.log 2>/dev/null || true
+          # раз в месяц «пульс», чтобы GitHub не отключил расписание за неактивность
+          if git diff --cached --quiet; then
+            LAST=$(git log -1 --format=%ct)
+            if [ $(( $(date +%s) - LAST )) -gt 2592000 ]; then git commit --allow-empty -m "heartbeat" -q; fi
+          else
+            git commit -m "replies $(date -u +%F\ %H:%M)" -q
+          fi
+          git pull --rebase -q || true
+          git push -q || true
