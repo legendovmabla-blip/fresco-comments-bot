@@ -45,8 +45,10 @@ jobs:
                Для skip вызови `python3 comments.py skip <comment_id> <причина>`.
             Каждый комментарий должен получить reply или skip. Сомневаешься, публиковать ли, делай skip.
             Не используй длинное тире. Не меняй никакие файлы, кроме /tmp. Секреты не печатай.
+            Запускай ТОЛЬКО команды вида `python3 comments.py ...` одной строкой, без cd, без пайпов и без других команд. Текст ответа записывай инструментом Write.
           claude_args: |
             --max-turns 40
+            --permission-mode dontAsk
             --allowedTools "Bash(python3 comments.py:*),Read,Write(/tmp/*)"
       - name: Сохраняем состояние и журнал
         if: always()
