@@ -1,6 +1,7 @@
 name: fresco-autoreplies
 on:
-  # SCHEDULE_PLACEHOLDER
+  schedule:
+    - cron: "*/5 * * * *"
   workflow_dispatch:
     inputs:
       max_replies:
