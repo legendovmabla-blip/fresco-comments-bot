@@ -123,6 +123,8 @@ def reply(cid, path):
     s = load()
     if replied_today(s) >= DAY_LIMIT: sys.exit(f"лимит {DAY_LIMIT} ответов в сутки исчерпан")
     cap = int(os.environ.get("MAX_REPLIES_THIS_RUN", "0") or 0)       # лимит на один запуск (для проб)
+    rid = os.environ.get("GITHUB_RUN_ID", "local")
+    if s.get("run_id") != rid: s["run_id"], s["run_replies"] = rid, 0
     if cap and s.get("run_replies", 0) >= cap: sys.exit(f"лимит {cap} ответов на этот запуск исчерпан")
     text = Path(path).read_text().strip()
     if not text: sys.exit("пустой текст")
@@ -131,13 +133,15 @@ def reply(cid, path):
     c = api("GET", Y + f"comments?part=snippet&id={cid}", at)["items"][0]["snippet"]
     parent = c.get("parentId") or cid
     if c.get("parentId"): text = f"@{c.get('authorDisplayName','').lstrip('@')} {text}"
+    try: vid = api("GET", Y + f"commentThreads?part=snippet&id={parent}", at)["items"][0]["snippet"]["videoId"]
+    except Exception: vid = ""
     r = api("POST", Y + "comments?part=snippet", at, {"snippet": {"parentId": parent, "textOriginal": text}})
     s["handled"][cid] = "replied"; s["run_replies"] = s.get("run_replies", 0) + 1
     s["replied"].append({"at": now().strftime("%Y-%m-%dT%H:%M:%SZ"), "comment": cid, "thread": parent,
                          "to_channel": c.get("authorChannelId", {}).get("value"), "reply_id": r["id"]})
     save(s)
     with open(LOG, "a") as f:
-        f.write(f"{now():%Y-%m-%d %H:%M} | https://youtube.com/watch?v={c.get('videoId')}&lc={cid} | {c.get('authorDisplayName')}: {c.get('textOriginal','')[:200]!r}\n    → {text}\n")
+        f.write(f"{now():%Y-%m-%d %H:%M} | https://youtube.com/watch?v={vid}&lc={cid} | {c.get('authorDisplayName')}: {c.get('textOriginal','')[:200]!r}\n    → {text}\n")
     print(f"ответ опубликован: {r['id']}")
 
 def skip(cid, why="skip"):
