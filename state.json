@@ -1441,7 +1441,12 @@
   "UgxZPdeWFns_MmfFS8B4AaABAg": "мат_и_насилие",
   "UgwLW9LuMolcr-dsj7R4AaABAg": "пустая_реплика",
   "UgxUVUkeHmW8kKOYIBx4AaABAg": "расовая_тема_без_транскрипта",
-  "UgxnHHucQA8eKfWiqB94AaABAg": "короткая_реплика_без_транскрипта"
+  "UgxnHHucQA8eKfWiqB94AaABAg": "короткая_реплика_без_транскрипта",
+  "Ugw5Jd3tftTDqoFoJxJ4AaABAg": "нет_текста_ролика_вопрос_про_сюжет",
+  "UgwCpP2KiDdzPSl8owp4AaABAg": "нет_текста_ролика_мат",
+  "UgzQbiUn_NSCU978R-p4AaABAg": "нет_текста_ролика_неясный_комментарий",
+  "UgzUly11_sNxsaKHaRF4AaABAg": "нет_текста_ролика_пустой_комментарий",
+  "UgwPq4_Pc1Y2pI9_nGB4AaABAg": "нет_текста_ролика_нет_контекста"
  },
  "replied": [
   {
