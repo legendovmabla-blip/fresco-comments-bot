@@ -1606,7 +1606,20 @@
   "Ugz5S0u5ewgMrZffKBd4AaABAg": "короткая_реплика_без_вопроса",
   "Ugx0-BeEJVxKw_RXbwN4AaABAg": "короткая_реплика_смайлик",
   "Ugyy-56EW3mYTS1OqkF4AaABAg": "вопрос_не_по_теме_нет_транскрипта",
-  "UgyssnfarCrGnhSWNY14AaABAg": "юридическая_реплика_не_по_теме"
+  "UgyssnfarCrGnhSWNY14AaABAg": "юридическая_реплика_не_по_теме",
+  "UgwyhQZN2asf-r3HdnN4AaABAg": "нет_транскрипта_спорная_тема",
+  "UgzzC0TRmjW8w34aE6t4AaABAg": "нет_транскрипта_короткая_похвала",
+  "UgzhXGF3wslAENkfb9V4AaABAg": "нет_транскрипта_короткая_похвала",
+  "UgzJr_eH1_TryRVj-Il4AaABAg": "нет_транскрипта_короткая_похвала",
+  "Ugz8DfjyNvJQGQN0q5p4AaABAg": "нет_транскрипта_короткая_похвала",
+  "UgyMqHk2XpUCgFNQbpN4AaABAg": "агрессия_к_зрителям_нет_транскрипта",
+  "UgzEz1AjafeQ1sr-jWJ4AaABAg": "пустой_комментарий",
+  "UgyYrf59dPf46nQwY5J4AaABAg": "нет_транскрипта_короткая_похвала",
+  "UgyQKdfe5mxegTwRQWx4AaABAg": "вопрос_о_содержании_ролика_нет_транскрипта",
+  "UgxVvvmfJAXMdW0cOhF4AaABAg": "нет_транскрипта_спорная_тема",
+  "UgyS1RHLI4_EyaGFQ_h4AaABAg": "нет_транскрипта_спорная_тема",
+  "UgwEK5p4S7NGtb2gp2p4AaABAg": "вопрос_о_ролике_нет_транскрипта",
+  "UgyW-_QQqBn2mWDeafZ4AaABAg": "не_удалось_записать_файл_ответа"
  },
  "replied": [
   {
