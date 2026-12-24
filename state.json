@@ -1623,7 +1623,15 @@
   "UgxMZg1NWKC4XpHiNeJ4AaABAg": "нет_текста_ролика_пустой_комментарий",
   "UgwuCGM9W6pu09sjgNx4AaABAg": "нет_текста_ролика_пустой_комментарий",
   "UgwO8t4KoGjdJ7jSj-h4AaABAg": "нет_текста_ролика_неясный_контекст",
-  "UgxKVPh9FsTk2OeE4q54AaABAg": "нет_текста_ролика_пустой_комментарий"
+  "UgxKVPh9FsTk2OeE4q54AaABAg": "нет_текста_ролика_пустой_комментарий",
+  "UgzZ705xJGHlnNc0X_p4AaABAg": "пустой комментарий без темы",
+  "UgzGN8EsWvdcHgvVhId4AaABAg": "оскорбление, нет контекста ролика",
+  "Ugy1B-bwEv0PiNJH5hV4AaABAg": "призыв к насилию",
+  "UgwDtP15yzcbJkKiBr14AaABAg": "нет транскрипта, ролик неизвестен",
+  "UgzDkVLN_Di_AXxFaEh4AaABAg": "нет транскрипта, одобрение насилия",
+  "Ugxt4HoKa2qTpdY-0Ct4AaABAg": "призыв к насилию над детьми",
+  "UgzxD3HWPcE1j0b4pzt4AaABAg": "нет транскрипта, детали ролика неизвестны",
+  "Ugwpmo4uvkJfINrSnbt4AaABAg": "спор о полах, не по теме"
  },
  "replied": [
   {
