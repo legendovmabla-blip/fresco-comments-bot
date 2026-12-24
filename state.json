@@ -1641,7 +1641,11 @@
   "Ugy591JupwjviE15QMl4AaABAg": "пустой_комментарий",
   "UgyMCMON-vZ_lmvZQ1l4AaABAg": "пустая_похвала",
   "UgzAZa46wPtiQEKzMQR4AaABAg": "вопрос_не_по_теме_нет_данных",
-  "Ugy8wLLzGkeW8HCa3614AaABAg": "нет_текста_ролика_сомнение"
+  "Ugy8wLLzGkeW8HCa3614AaABAg": "нет_текста_ролика_сомнение",
+  "UgxlZvCi7chgZo8N0aN4AaABAg": "неясный_короткий_комментарий",
+  "UgzJP1jPRL6fyOTahuB4AaABAg": "отсылка_к_сериалу_без_вопроса",
+  "UgyntE7mnWWyrWBQcSF4AaABAg": "оскорбительный_тон_спор_зрителей",
+  "Ugz9fbS6hY-v-v8_rQl4AaABAg": "длинный_спорный_без_текста_ролика"
  },
  "replied": [
   {
