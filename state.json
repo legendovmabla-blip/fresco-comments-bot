@@ -904,7 +904,12 @@
   "Ugy4KuoQya0tK7pAuqh4AaABAg": "пустая_реплика_без_вопроса",
   "Ugy-ZUOJuGpMP9nnY_14AaABAg": "нет_транскрипта_англ_выпад",
   "UgxB_L93kCWhRLg2Gax4AaABAg": "нет_транскрипта_насилие_без_контекста",
-  "Ugwi3tNQD8dx0ohOk-d4AaABAg": "пустой_комментарий_без_темы"
+  "Ugwi3tNQD8dx0ohOk-d4AaABAg": "пустой_комментарий_без_темы",
+  "UgyiUsohxkeeOEMyqjB4AaABAg": "насилие_нет_текста_ролика",
+  "Ugzpg2LhTK4zTq0DEbl4AaABAg": "нет_текста_ролика_тема_про_россию",
+  "UgzwIWGsyLk1vWnx8F14AaABAg": "нет_текста_ролика_неясен_контекст",
+  "UgyNIKv8lK8zHztcuDV4AaABAg": "нет_текста_ролика_неясно_о_ком",
+  "UgyZluZQA9iPD1-lSad4AaABAg": "нет_текста_ролика_неясен_контекст"
  },
  "replied": [
   {
