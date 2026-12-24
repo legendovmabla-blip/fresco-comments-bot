@@ -1601,7 +1601,12 @@
   "Ugz3jEhx8s8MDHEJNOF4AaABAg": "нет_текста_ролика_неясен_контекст",
   "UgytuTux4V6Np3MxOaZ4AaABAg": "нет_текста_ролика_неясен_контекст",
   "UgzOIA1ZJD0gAsDq_nJ4AaABAg": "short_opinion_no_context",
-  "UgxEFVhOs1ENnJvlY2Z4AaABAg": "joke_no_context"
+  "UgxEFVhOs1ENnJvlY2Z4AaABAg": "joke_no_context",
+  "Ugx7qCuGUghf6W7RxeR4AaABAg": "короткая_реплика_без_вопроса",
+  "Ugz5S0u5ewgMrZffKBd4AaABAg": "короткая_реплика_без_вопроса",
+  "Ugx0-BeEJVxKw_RXbwN4AaABAg": "короткая_реплика_смайлик",
+  "Ugyy-56EW3mYTS1OqkF4AaABAg": "вопрос_не_по_теме_нет_транскрипта",
+  "UgyssnfarCrGnhSWNY14AaABAg": "юридическая_реплика_не_по_теме"
  },
  "replied": [
   {
