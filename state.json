@@ -899,7 +899,11 @@
   "Ugwj-GTmzK_KochhOBp4AaABAg": "пустой_комментарий",
   "UgyyMpCCKEX_OeM183p4AaABAg": "нет_текста_ролика_неясно_о_ком_речь",
   "UgzgU5uaNSm5_M3Ln-14AaABAg": "нет_текста_ролика_сомнение",
-  "UgzrKdKPfnIvRtkp3qV4AaABAg": "нет_текста_ролика_реплика_не_по_теме"
+  "UgzrKdKPfnIvRtkp3qV4AaABAg": "нет_текста_ролика_реплика_не_по_теме",
+  "Ugwi9s-IwaLPX9c_ZwV4AaABAg": "нет_транскрипта_реплика_без_вопроса",
+  "Ugy4KuoQya0tK7pAuqh4AaABAg": "пустая_реплика_без_вопроса",
+  "Ugy-ZUOJuGpMP9nnY_14AaABAg": "нет_транскрипта_англ_выпад",
+  "UgxB_L93kCWhRLg2Gax4AaABAg": "нет_транскрипта_насилие_без_контекста"
  },
  "replied": [
   {
