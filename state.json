@@ -1125,7 +1125,11 @@
   "UgycyZkNJ5FeHspk9b54AaABAg": "спор_зрителей",
   "UgwtlnEoRdr7SxwS8uF4AaABAg": "сомнение_нет_текста",
   "UgxS-5BzE0k0nXPNCOV4AaABAg": "сомнение_нет_текста",
-  "UgyhvSUnXSbah0Qnojt4AaABAg": "одобрение_насилия"
+  "UgyhvSUnXSbah0Qnojt4AaABAg": "одобрение_насилия",
+  "UgzLSjE6EzhsAzHcEWp4AaABAg": "нет_текста_ролика_тема_насилия",
+  "UgyPXs3Y4y_tNKDbqGx4AaABAg": "нет_текста_ролика_пустой_комментарий",
+  "UgwGlQs9rPxh4e5wcIV4AaABAg": "нет_текста_ролика_нет_темы_для_ответа",
+  "UgzcwE9HhoU04gHEHdR4AaABAg": "нет_текста_ролика_одобрение_насилия"
  },
  "replied": [
   {
