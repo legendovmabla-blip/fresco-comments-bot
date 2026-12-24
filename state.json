@@ -896,7 +896,10 @@
   "Ugxi5YQbxXikremPwp14AaABAg": "не_по_теме_личная_история",
   "Ugzx_IWhn4C0ML1bjz94AaABAg": "нет_транскрипта_пустая_похвала",
   "UgzpRXB1XvgmAZHU1Bd4AaABAg": "нет_транскрипта_реплика_без_вопроса",
-  "Ugwj-GTmzK_KochhOBp4AaABAg": "пустой_комментарий"
+  "Ugwj-GTmzK_KochhOBp4AaABAg": "пустой_комментарий",
+  "UgyyMpCCKEX_OeM183p4AaABAg": "нет_текста_ролика_неясно_о_ком_речь",
+  "UgzgU5uaNSm5_M3Ln-14AaABAg": "нет_текста_ролика_сомнение",
+  "UgzrKdKPfnIvRtkp3qV4AaABAg": "нет_текста_ролика_реплика_не_по_теме"
  },
  "replied": [
   {
