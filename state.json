@@ -1478,7 +1478,11 @@
   "Ugwdp_FPM_noCdg8KRt4AaABAg": "одно_слово_без_транскрипта",
   "UgzxlgOGjFariQe7re14AaABAg": "не_по_теме_без_транскрипта",
   "UgxzpsStgrUU-4gTHW94AaABAg": "пустая_реакция_без_транскрипта",
-  "UgwY_xoLtgr9W7WGKsJ4AaABAg": "пустая_похвала_без_транскрипта"
+  "UgwY_xoLtgr9W7WGKsJ4AaABAg": "пустая_похвала_без_транскрипта",
+  "UgxyL71dtzm4oYgnovV4AaABAg": "нет_текста_ролика_короткий_комментарий",
+  "UgzcXhNvx2H1bRJ7NyR4AaABAg": "нет_текста_ролика_непонятный_комментарий",
+  "Ugyg-08-dDhnZ-iJmdt4AaABAg": "пустой_комментарий_без_вопроса",
+  "UgyQIaiwLkF3j84ZP9Z4AaABAg": "нет_текста_ролика_нельзя_опираться_на_содержание"
  },
  "replied": [
   {
