@@ -675,7 +675,9 @@
   "Ugy5ugoFlp86AjbgGBt4AaABAg": "нет_текста_ролика_контекст_неясен",
   "UgxPzLWGP61yww_5S3B4AaABAg": "пустой_комментарий",
   "UgyR-eE5OpogMGjC4_B4AaABAg": "нет_текста_ролика_неясный_контекст",
-  "Ugxe653pFJvEKp4CwfZ4AaABAg": "no_transcript_and_write_denied"
+  "Ugxe653pFJvEKp4CwfZ4AaABAg": "no_transcript_and_write_denied",
+  "UgyFiFVZcbVMtDYnwhl4AaABAg": "пустой_комментарий_без_текста_ролика",
+  "UgwHs2-MU04B3y-1Mgp4AaABAg": "нет_текста_ролика_и_упоминание_блогеров_с_грубостью"
  },
  "replied": [
   {
