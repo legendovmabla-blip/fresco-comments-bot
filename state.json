@@ -736,7 +736,9 @@
   "UgxWNvn8uE58HDUgQOR4AaABAg": "пустой комментарий, только смайлики",
   "UgxRJbLsMBu_BjI0HIR4AaABAg": "нет текста ролика, комментарий не по теме",
   "UgyJZEW6tQ0A2b3mVx54AaABAg": "нет_транскрипта_ролик_неизвестен",
-  "UgyUW2lBL9zDpAL-joR4AaABAg": "короткая_реплика_без_вопроса_нет_транскрипта"
+  "UgyUW2lBL9zDpAL-joR4AaABAg": "короткая_реплика_без_вопроса_нет_транскрипта",
+  "UgyWIcC7lapr06Hh_3F4AaABAg": "пустой_комментарий_без_контекста",
+  "UgwyOQyW7xHZewipIlh4AaABAg": "мат_и_нет_содержания"
  },
  "replied": [
   {
