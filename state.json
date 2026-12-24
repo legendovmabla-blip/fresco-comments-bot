@@ -1145,7 +1145,14 @@
   "UgyRpHVlGvRhMSXFQQ94AaABAg": "нет_текста_ролика",
   "UgyDRvBTqcsStV18lTd4AaABAg": "нет_текста_ролика_неясный_контекст",
   "UgxvLYILTCKjLdnwhAF4AaABAg": "грубый_комментарий_мат",
-  "Ugzqq0wYtkBe-8gVpCx4AaABAg": "пустой_смайлик"
+  "Ugzqq0wYtkBe-8gVpCx4AaABAg": "пустой_смайлик",
+  "UgzCmNIJ3KrUhFgHeG14AaABAg": "нет_текста_ролика_контекст_неясен",
+  "UgxAYNp6Gd0qDviFF9V4AaABAg": "пустой_комментарий",
+  "Ugw8VmBleOeL7Ub4HVh4AaABAg": "нет_текста_ролика_дубль",
+  "UgzBHI3bhLLkUxezCx54AaABAg": "нет_текста_ролика_дубль",
+  "UgxcLbIwbaZwLqXOXvZ4AaABAg": "мат_призыв_к_драке",
+  "UgxznOAZE5j278GJkzF4AaABAg": "нет_текста_ролика_контекст_неясен",
+  "UgxqAaF4SUzpGyzuast4AaABAg": "призыв_к_драке_без_контекста"
  },
  "replied": [
   {
