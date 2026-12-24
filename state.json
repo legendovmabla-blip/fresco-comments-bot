@@ -1446,7 +1446,12 @@
   "UgwCpP2KiDdzPSl8owp4AaABAg": "нет_текста_ролика_мат",
   "UgzQbiUn_NSCU978R-p4AaABAg": "нет_текста_ролика_неясный_комментарий",
   "UgzUly11_sNxsaKHaRF4AaABAg": "нет_текста_ролика_пустой_комментарий",
-  "UgwPq4_Pc1Y2pI9_nGB4AaABAg": "нет_текста_ролика_нет_контекста"
+  "UgwPq4_Pc1Y2pI9_nGB4AaABAg": "нет_текста_ролика_нет_контекста",
+  "UgwCsi-HWZl0tEm6dxR4AaABAg": "шутка_про_другого_человека_без_контекста_ролика",
+  "UgykxiLkSjGaWZPAGYx4AaABAg": "нет_текста_ролика_спорная_оценка_ситуации",
+  "UgzRVFhEGzzvJZuU_ql4AaABAg": "неясный_комментарий_без_контекста",
+  "UgzrU2jqBqAPkWfkLdR4AaABAg": "пустой_комментарий",
+  "UgyxojfY8pLwRKcwuLh4AaABAg": "нет_текста_ролика_одобрение_насилия"
  },
  "replied": [
   {
