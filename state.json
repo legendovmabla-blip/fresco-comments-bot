@@ -1658,7 +1658,10 @@
   "UgwPMXld2f4h59Jv4Pp4AaABAg": "не_удалось_записать_файл_ответа",
   "UgxWk7-BMkZzE86J4J54AaABAg": "не_удалось_записать_файл_ответа",
   "Ugzc9U7nVb_ztqwzySR4AaABAg": "нет_текста_ролика_неясен_контекст",
-  "Ugy3gPavvP5psCW84fd4AaABAg": "пустой_смайлик"
+  "Ugy3gPavvP5psCW84fd4AaABAg": "пустой_смайлик",
+  "UgyDnVAvPoJ0hoJnVlR4AaABAg": "нет_транскрипта_и_нет_вопроса",
+  "UgwLmEVIdkdmEFcWMtd4AaABAg": "нет_транскрипта_короткая_реакция",
+  "Ugxo0Lc7WE4V8WUEf114AaABAg": "нет_транскрипта_короткая_реакция"
  },
  "replied": [
   {
