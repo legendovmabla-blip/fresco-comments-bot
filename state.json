@@ -747,7 +747,10 @@
   "UgwpOEQ_xWHAq0HsH1B4AaABAg": "нет_текста_ролика_и_мат",
   "UgzbjiF8S6-fj0WRYgx4AaABAg": "нет_текста_ролика_нельзя_судить_о_сюжете",
   "UgzID9bxVAvFQ77wrK14AaABAg": "нет_транскрипта_контекст_неясен",
-  "UgwYHLqUZzOS3sg2v0N4AaABAg": "пустая_похвала_без_транскрипта"
+  "UgwYHLqUZzOS3sg2v0N4AaABAg": "пустая_похвала_без_транскрипта",
+  "UgyN1pqLxR_ozStR-nh4AaABAg": "пустое_согласие_без_текста_ролика",
+  "UgxUiOQ2lqFkF2Y3m5d4AaABAg": "пустая_похвала_без_текста_ролика",
+  "Ugz9tXw3OSbJaM3i4Ix4AaABAg": "шутка_без_текста_ролика"
  },
  "replied": [
   {
