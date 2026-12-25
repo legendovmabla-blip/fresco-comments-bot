@@ -3367,7 +3367,11 @@
   "UgxSXMxOOG1z7eAvdFJ4AaABAg": "короткая_реплика_без_содержания",
   "Ugxx1oWnxFXFI7kf0Rh4AaABAg": "нет_текста_ролика_одобрение_насилия",
   "Ugzj-5gSZeIkA0TsH_B4AaABAg": "нет_текста_ролика_неясный_контекст",
-  "UgzMsNdk2dU9mNOGfhF4AaABAg": "личная_история_про_драку_нет_текста_ролика"
+  "UgzMsNdk2dU9mNOGfhF4AaABAg": "личная_история_про_драку_нет_текста_ролика",
+  "UgyjLFAdfB7DahXlzWN4AaABAg": "no_transcript_unclear_context",
+  "UgxOa77bQlmXBMh6PIB4AaABAg": "empty_comment",
+  "UgxhBOBC9BYvSVSYEqN4AaABAg": "hate_speech",
+  "UgybkozVTlxsvsELPRR4AaABAg": "no_transcript_unclear_context"
  },
  "replied": [
   {
