@@ -1933,7 +1933,11 @@
   "UgxWP6fLKuUpB64R5_54AaABAg": "пустой_комментарий_эмодзи",
   "UgxD7awRDnRMqXl6BwF4AaABAg": "короткое_без_контекста_нет_текста_ролика",
   "UgzOwiJ3aJC7nyTLBkF4AaABAg": "пустой_комментарий_эмодзи",
-  "UgzFgQVbbb8zPEsotv54AaABAg": "пустой_текст"
+  "UgzFgQVbbb8zPEsotv54AaABAg": "пустой_текст",
+  "Ugxeg8DpINpKcYQ6qXJ4AaABAg": "нет_текста_ролика_спорная_оценка",
+  "Ugy3rFuDK1LadH1v5cR4AaABAg": "нет_текста_ролика_короткая_реплика",
+  "UgzymZ-pXz1WEkf7H9Z4AaABAg": "нет_текста_ролика_насилие",
+  "UgyU4SGgqczi6zyojSp4AaABAg": "только_смайлики"
  },
  "replied": [
   {
