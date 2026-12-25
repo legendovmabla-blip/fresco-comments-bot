@@ -3252,7 +3252,13 @@
   "Ugy2tjvykoiPJKDt7ZR4AaABAg": "пустой_комментарий_без_транскрипта",
   "UgxRoqdi6Az1T5o8UMh4AaABAg": "только_смайлики",
   "UgzLwMXeVU73ZiLo5394AaABAg": "нет_транскрипта_не_знаю_содержание_ролика",
-  "Ugy-Y08j3M7EcSAbhwJ4AaABAg": "пустой_текст"
+  "Ugy-Y08j3M7EcSAbhwJ4AaABAg": "пустой_текст",
+  "Ugzp8ivBSPXmfgiR7X14AaABAg": "неинформативный_коммент",
+  "Ugx7xVMi4ViLQLKAPSV4AaABAg": "нет_текста_ролика_сомнение",
+  "UgwF5i2MaCIKYCPEUmJ4AaABAg": "короткая_реакция",
+  "UgxcQ2BeCcBhZ3KXKlp4AaABAg": "короткая_реакция",
+  "UgxrYR_SWtZd8DJJGkl4AaABAg": "смайлики",
+  "Ugyg0RzKdI_NtiR4bWR4AaABAg": "политика_нет_текста_ролика"
  },
  "replied": [
   {
