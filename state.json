@@ -3051,7 +3051,17 @@
   "UgyAIbMszmJSrrQCtVN4AaABAg": "без_транскрипта",
   "Ugw1x4egOXP0byfow3x4AaABAg": "непонятно_без_транскрипта",
   "Ugz8S-EFjmer8o2Uadx4AaABAg": "смайлики",
-  "UgzfXZaPCx-1wNpITtN4AaABAg": "без_транскрипта"
+  "UgzfXZaPCx-1wNpITtN4AaABAg": "без_транскрипта",
+  "UgwBSrRt1ZttB6PwlDB4AaABAg": "короткий_комментарий_без_вопроса",
+  "UgyUrcmVm8Fg5OQjzzB4AaABAg": "реакция_без_вопроса_нет_текста_ролика",
+  "Ugzy6q86auIis6hSB-54AaABAg": "нет_текста_ролика_сомнение",
+  "Ugzbc5frNE40axMJ7Ld4AaABAg": "одобрение_насилия_нет_текста_ролика",
+  "Ugz5om0oLmPahpjCS5R4AaABAg": "пустая_реакция",
+  "UgwzysSgE7MbQ6fMGQV4AaABAg": "одобрение_нет_текста_ролика",
+  "UgxVWjc1YzS1vM-poyd4AaABAg": "шутка_нет_текста_ролика",
+  "UgzFjoEyRvBEIdGgZOR4AaABAg": "вопрос_про_ИИ_не_по_теме",
+  "UgxzWWCO-pKdl4j4Y4R4AaABAg": "смайлик",
+  "Ugx-BGOMQ23Q9DJW5_54AaABAg": "призыв_к_насилию"
  },
  "replied": [
   {
