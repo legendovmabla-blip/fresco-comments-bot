@@ -1697,7 +1697,9 @@
   "UgwCzAC_vuGeA1dwLoh4AaABAg": "нет_транскрипта_короткий_комментарий",
   "UgxLYJGLqNNAoSKUaat4AaABAg": "нет_контекста_ролика_непонятный_комментарий",
   "Ugwf-VDvYe4cPtObm6d4AaABAg": "нет_текста_ролика_неясно_о_чём_речь",
-  "Ugx6LaBgArBiYs2_AwF4AaABAg": "пустой_комментарий_смайлики"
+  "Ugx6LaBgArBiYs2_AwF4AaABAg": "пустой_комментарий_смайлики",
+  "UgyGjfTUKBixjMwaDSF4AaABAg": "вопрос_про_нейронку_без_контекста_ролика",
+  "UgzVNtsDveYna9sRAj14AaABAg": "нет_текста_ролика_смысл_неясен"
  },
  "replied": [
   {
