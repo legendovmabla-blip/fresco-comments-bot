@@ -1886,7 +1886,13 @@
   "UgwK0X4GqEtUORqsamZ4AaABAg": "пустая_реакция",
   "UgxhduIuUsz7khGKNQV4AaABAg": "не_удалось_записать_файл_ответа_нет_текста_ролика",
   "UgzQSoAuu81-wTGxCv14AaABAg": "нет текста ролика, спорная тема, лучше не отвечать",
-  "UgyyOxuEKyKznvXidht4AaABAg": "шутка без содержания"
+  "UgyyOxuEKyKznvXidht4AaABAg": "шутка без содержания",
+  "UgwFbiL2Gy7yNOn-nDN4AaABAg": "короткая_реплика_без_темы",
+  "UgynMWP189U58P3dq2Z4AaABAg": "короткая_реплика_нет_транскрипта",
+  "Ugw50cXlBs5VWI6nMkZ4AaABAg": "пустой_комментарий",
+  "UgwC1dfHjgpGkshC1HR4AaABAg": "пустая_реплика",
+  "Ugy6k55MpcT1FBw_7yp4AaABAg": "пустая_реплика_смайлики",
+  "UgypxeB7EwlTZmmB-zJ4AaABAg": "нет_транскрипта_тема_насилия_не_ясна"
  },
  "replied": [
   {
