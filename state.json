@@ -1725,7 +1725,10 @@
   "UgxE1zaEtUBlwHKdCT14AaABAg": "пустой_комментарий_без_вопроса",
   "UgzVX_2VQoiYpaj8Ggh4AaABAg": "нет_транскрипта_и_реплика_про_драку",
   "Ugx-0yG2078wUoVLQnx4AaABAg": "нет_транскрипта_односложный_комментарий",
-  "Ugx1TNrn4DGcKMk8wyh4AaABAg": "пустой_текст"
+  "Ugx1TNrn4DGcKMk8wyh4AaABAg": "пустой_текст",
+  "Ugyc52IXGKFvas6gua54AaABAg": "пустой_комментарий_без_текста_ролика",
+  "UgzIbWALeSRzoqh7zO54AaABAg": "нет_транскрипта_и_неясный_контекст_насилия",
+  "UgyiR6e6dCRNK0ctOrt4AaABAg": "нет_транскрипта_сомнение"
  },
  "replied": [
   {
