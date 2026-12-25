@@ -1880,7 +1880,11 @@
   "UgxzWikGwR9_JDj0u-x4AaABAg": "пустой_комментарий",
   "UgwLAH6mujnm1W474jV4AaABAg": "нет_транскрипта_одобрение_насилия",
   "UgyjsfsAT1ZzyaXBZxh4AaABAg": "нет_транскрипта_неясный_контекст",
-  "UgyOKCdUkoa7S3OVRBB4AaABAg": "нет_транскрипта_неясный_контекст"
+  "UgyOKCdUkoa7S3OVRBB4AaABAg": "нет_транскрипта_неясный_контекст",
+  "Ugy8xjU7pLcrLX7NXBl4AaABAg": "нет_текста_ролика_неясный_контекст",
+  "UgxqWG218Q5doJSOn-x4AaABAg": "нет_текста_ролика_вопрос_про_постановку",
+  "UgwK0X4GqEtUORqsamZ4AaABAg": "пустая_реакция",
+  "UgxhduIuUsz7khGKNQV4AaABAg": "не_удалось_записать_файл_ответа_нет_текста_ролика"
  },
  "replied": [
   {
