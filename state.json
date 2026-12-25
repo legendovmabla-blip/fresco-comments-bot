@@ -2726,7 +2726,17 @@
   "UgxgT-C3pQ8sZvaTYvp4AaABAg": "пустой_комментарий",
   "UgxdwWKF-elGyPgJVkN4AaABAg": "нет_транскрипта_сомнение",
   "UgzFzgtcetwlhIRBDrx4AaABAg": "нет_транскрипта_насилие_сомнение",
-  "UgyjnbMTxT_NH-VD4rF4AaABAg": "нет_транскрипта_насилие_сомнение"
+  "UgyjnbMTxT_NH-VD4rF4AaABAg": "нет_транскрипта_насилие_сомнение",
+  "UgwJpoh0PSQJihAD1sZ4AaABAg": "пустое одобрение",
+  "Ugxql8I0BwWFcvgGhch4AaABAg": "короткое_одобрение_без_вопроса",
+  "Ugy7pQUJFdobJXS6m6F4AaABAg": "дубль_короткого_одобрения",
+  "Ugzwn968YJ4l6afDw1d4AaABAg": "пустое_одобрение",
+  "UgyTZIRUiW0gESXqrw94AaABAg": "пустое_одобрение",
+  "UgyiMNLqQ13MoiyBrSh4AaABAg": "нет_транскрипта_шутка_про_сюжет",
+  "UgyembR9Cp027hj1dC54AaABAg": "нет_транскрипта_реплика_про_ИИ",
+  "UgwWqSgfL2hQl2E9pVR4AaABAg": "пустое_одобрение",
+  "UgyBu-fu99Pc7ZA3qpB4AaABAg": "нет_транскрипта_короткое_мнение",
+  "UgwK_BSWHxCuShX2_vx4AaABAg": "нет_транскрипта_сюжет_неизвестен"
  },
  "replied": [
   {
