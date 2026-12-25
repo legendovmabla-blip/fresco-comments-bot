@@ -1937,7 +1937,14 @@
   "Ugxeg8DpINpKcYQ6qXJ4AaABAg": "нет_текста_ролика_спорная_оценка",
   "Ugy3rFuDK1LadH1v5cR4AaABAg": "нет_текста_ролика_короткая_реплика",
   "UgzymZ-pXz1WEkf7H9Z4AaABAg": "нет_текста_ролика_насилие",
-  "UgyU4SGgqczi6zyojSp4AaABAg": "только_смайлики"
+  "UgyU4SGgqczi6zyojSp4AaABAg": "только_смайлики",
+  "UgyTxyiJLhEXkm15TPJ4AaABAg": "пустой_комментарий_нет_транскрипта",
+  "UgxX1kpIVht3YJKza5N4AaABAg": "смайлики",
+  "UgxqfaOiCyY0yAEQ6854AaABAg": "нет_транскрипта_неясно_о_чем_ролик",
+  "UgyJ892SzoJ6f3eDyPh4AaABAg": "пустой_комментарий",
+  "UgwkeZTbBSeotiIRLlZ4AaABAg": "нет_транскрипта_гендерный_спор",
+  "Ugxtli-IrcFE_4F2dYJ4AaABAg": "оскорбление_нет_транскрипта",
+  "Ugw4sKRti7VlXp6BwL94AaABAg": "нет_транскрипта_сомнение"
  },
  "replied": [
   {
