@@ -3061,7 +3061,13 @@
   "UgxVWjc1YzS1vM-poyd4AaABAg": "шутка_нет_текста_ролика",
   "UgzFjoEyRvBEIdGgZOR4AaABAg": "вопрос_про_ИИ_не_по_теме",
   "UgxzWWCO-pKdl4j4Y4R4AaABAg": "смайлик",
-  "Ugx-BGOMQ23Q9DJW5_54AaABAg": "призыв_к_насилию"
+  "Ugx-BGOMQ23Q9DJW5_54AaABAg": "призыв_к_насилию",
+  "UgwCzLg2UaMzxiTOBBh4AaABAg": "нет_транскрипта_спорная_тема_насилия",
+  "UgyITyfDr3IIaMOgKqp4AaABAg": "нет_транскрипта_спорная_тема_насилия",
+  "UgzRRfhPxB8OFVYwHrF4AaABAg": "пустой_комментарий_без_контекста",
+  "Ugw5JArMG0frx_lp2dl4AaABAg": "нет_транскрипта_одобрение_насилия",
+  "UgyRn89cZCTBU4Dy1jR4AaABAg": "нет_транскрипта_одобрение_насилия",
+  "UgwJVag863qw6Si7TyJ4AaABAg": "нет_транскрипта_неясный_смысл"
  },
  "replied": [
   {
