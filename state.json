@@ -1884,7 +1884,9 @@
   "Ugy8xjU7pLcrLX7NXBl4AaABAg": "нет_текста_ролика_неясный_контекст",
   "UgxqWG218Q5doJSOn-x4AaABAg": "нет_текста_ролика_вопрос_про_постановку",
   "UgwK0X4GqEtUORqsamZ4AaABAg": "пустая_реакция",
-  "UgxhduIuUsz7khGKNQV4AaABAg": "не_удалось_записать_файл_ответа_нет_текста_ролика"
+  "UgxhduIuUsz7khGKNQV4AaABAg": "не_удалось_записать_файл_ответа_нет_текста_ролика",
+  "UgzQSoAuu81-wTGxCv14AaABAg": "нет текста ролика, спорная тема, лучше не отвечать",
+  "UgyyOxuEKyKznvXidht4AaABAg": "шутка без содержания"
  },
  "replied": [
   {
