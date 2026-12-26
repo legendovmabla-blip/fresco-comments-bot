@@ -3598,7 +3598,9 @@
   "Ugy9GrvIRl75p8FaoEx4AaABAg": "пустой_короткий_комментарий",
   "UgySFIpTOYw0C6hosa14AaABAg": "короткий_комментарий_без_транскрипта",
   "UgzogJN5V5qP0xA-vy94AaABAg": "нет_транскрипта_ролика_неясно_содержание",
-  "UgzZi73lF651MwZcw3Z4AaABAg": "нет_транскрипта_ролика_согласие_без_вопроса"
+  "UgzZi73lF651MwZcw3Z4AaABAg": "нет_транскрипта_ролика_согласие_без_вопроса",
+  "Ugy7ncKuF9WlTKCcAw14AaABAg": "короткая похвала без текста ролика",
+  "Ugwc8Q0McxRWNDvqbep4AaABAg": "неясно о чём, нет текста ролика"
  },
  "replied": [
   {
