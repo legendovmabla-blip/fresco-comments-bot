@@ -3581,7 +3581,10 @@
   "UgxzC7Skjf8PzcpMjUB4AaABAg": "пустой_комментарий",
   "UgxjeXljLqJXZa5nBk54AaABAg": "нет_текста_ролика_осуждение_жертвы",
   "UgzMvzVK7SdxpNRnohh4AaABAg": "нет_текста_ролика_одобрение_насилия",
-  "Ugxc5WNfFlRAtcMSnxl4AaABAg": "не_удалось_записать_файл_ответа"
+  "Ugxc5WNfFlRAtcMSnxl4AaABAg": "не_удалось_записать_файл_ответа",
+  "UgxCw5GCgSENJhYailR4AaABAg": "нет_транскрипта_неясный_ответ",
+  "Ugzvm60PLl6gFF7uTqp4AaABAg": "нет_транскрипта_комментарий_про_содержание_ролика",
+  "Ugy_9SuG2q3Ycdl5QA14AaABAg": "нет_транскрипта_комментарий_про_содержание_ролика"
  },
  "replied": [
   {
