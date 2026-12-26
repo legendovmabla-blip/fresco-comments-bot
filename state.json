@@ -3875,7 +3875,12 @@
   "UgxUeJD0tP5NsLQTazt4AaABAg": "нет_транскрипта_односложный",
   "UgwGYnov_xzp3NCRqhB4AaABAg": "нет_транскрипта_неясный_контекст",
   "Ugx0LqPXb9T1XIgYfaB4AaABAg": "нет_транскрипта_неясный_контекст",
-  "Ugz1iekE-TxtnxMbfnR4AaABAg": "только_смайлики"
+  "Ugz1iekE-TxtnxMbfnR4AaABAg": "только_смайлики",
+  "UgyrXjDh-ZO7pzpjk0Z4AaABAg": "пустой_короткий_комментарий_без_транскрипта",
+  "Ugy3Hd17a_4JfPVnCSF4AaABAg": "пустой_комментарий_смайлик",
+  "Ugxj-5h5tkrMAdKDJ694AaABAg": "непонятный_комментарий",
+  "UgynhiUjp2Mh6z-5ARt4AaABAg": "нет_транскрипта_оправдание_насилия_сомнительно",
+  "Ugxfveaob_EmbUg0uER4AaABAg": "нет_транскрипта_расовая_тема_риск"
  },
  "replied": [
   {
