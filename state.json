@@ -3529,7 +3529,9 @@
   "UgyR05R_u1QqYWPznO94AaABAg": "нет_текста_ролика_короткий_комментарий",
   "UgxI9pKJiI2o_hmRV_t4AaABAg": "нет_текста_ролика_насилие",
   "UgzPVjmSAfk_CHhKTwZ4AaABAg": "нет_текста_ролика_пустой_комментарий",
-  "UgyTO5sjT-2SyH1VVC54AaABAg": "мат_насилие_нет_текста_ролика"
+  "UgyTO5sjT-2SyH1VVC54AaABAg": "мат_насилие_нет_текста_ролика",
+  "UgyrdbtbyHBKhDlY9Ih4AaABAg": "короткая_похвала_без_контекста_ролика",
+  "UgzCxrey1M48VdAYflR4AaABAg": "призыв_к_насилию_и_нет_текста_ролика"
  },
  "replied": [
   {
