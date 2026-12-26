@@ -4455,7 +4455,19 @@
   "UgxIFdZ2Ge-FnDzJ7gt4AaABAg": "односложный_без_контекста",
   "UgzD0K6Q7znc9A0jRB14AaABAg": "односложный_без_контекста",
   "UgwaB5AN2yAwtYitlJl4AaABAg": "нет_текста_ролика_неясно_о_чем",
-  "Ugxp9fIeOV3vd0Tq3it4AaABAg": "неясный_смысл_нет_текста_ролика"
+  "Ugxp9fIeOV3vd0Tq3it4AaABAg": "неясный_смысл_нет_текста_ролика",
+  "UgyurfUOPmTWlXO7uUZ4AaABAg": "пустой_смайлик",
+  "Ugz4D01py4ohRa_Wal14AaABAg": "пустая_похвала",
+  "UgxJpWVZ7oHtfcYQKyV4AaABAg": "пустые_смайлики",
+  "UgwY-jBCu67IldH753F4AaABAg": "пустая_реплика",
+  "UgxPQqzt9zgB8pQXla14AaABAg": "пустые_смайлики",
+  "UgzqN_4CrlAL9Y3z9Y14AaABAg": "пустая_реплика",
+  "Ugxe36flFdy4ltCEy3x4AaABAg": "пустая_реплика_про_насилие",
+  "UgyoqrlW84lry4-HeIt4AaABAg": "юридический_вопрос_нет_транскрипта",
+  "Ugx38IPV5f2thwUv0QJ4AaABAg": "нет_транскрипта_спор_о_деталях_ролика",
+  "UgxaP4rFlFpD1snHCdd4AaABAg": "нет_транскрипта_сомнение",
+  "Ugwpm17JPtIYB41NTaB4AaABAg": "нет_транскрипта_сомнение",
+  "Ugxile8frsfRvc0FQhN4AaABAg": "нет_транскрипта_длинный_разбор_сомнение"
  },
  "replied": [
   {
