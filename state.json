@@ -3804,7 +3804,10 @@
   "UgzbuCSkXXGwiigJGE54AaABAg": "пустой_смайлик",
   "UgzEbrK0rqut2R3a0KZ4AaABAg": "нет_текста_ролика_короткая_похвала",
   "Ugw-qClmLpPiDG5pyXp4AaABAg": "нет_текста_ролика_неясно_о_чём_речь",
-  "Ugx6PHbWUy6v4wjP5zp4AaABAg": "неясный_вопрос_без_транскрипта"
+  "Ugx6PHbWUy6v4wjP5zp4AaABAg": "неясный_вопрос_без_транскрипта",
+  "Ugyjg6--u9SUzUJLW_14AaABAg": "нет_транскрипта_неясный_контекст",
+  "UgwJEFxLpyw0jX_q2nx4AaABAg": "пустой_комментарий",
+  "UgwKipiscYgoe9w3gm54AaABAg": "пустой_комментарий_смайлики"
  },
  "replied": [
   {
