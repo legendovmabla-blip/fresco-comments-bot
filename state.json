@@ -3856,7 +3856,11 @@
   "UgwFs8IRZFvCknXWGqd4AaABAg": "пустой_комментарий",
   "UgyjDNX2ebsxnrZlICh4AaABAg": "пустой_комментарий",
   "UgwmqSjiblogi_LOVIF4AaABAg": "нет_текста_ролика",
-  "UgzyTqaE2UrXmXuLnzJ4AaABAg": "нет_текста_ролика_одобрение_насилия"
+  "UgzyTqaE2UrXmXuLnzJ4AaABAg": "нет_текста_ролика_одобрение_насилия",
+  "UgwJf72PcT2IOjZtvHR4AaABAg": "мат_и_нет_транскрипта",
+  "UgwDs0K0U5WVmpthLIZ4AaABAg": "нет_транскрипта_контекст_неясен",
+  "UgzE9tGWkQhG6vSX2SZ4AaABAg": "нет_транскрипта_шутка_не_по_теме",
+  "UgzcmJ3VNAoYLbz4kuV4AaABAg": "пустая_похвала_смайлики"
  },
  "replied": [
   {
