@@ -4270,7 +4270,14 @@
   "UgwgmlAwTmvuJK6DHzZ4AaABAg": "нет данных о продолжении",
   "UgwEwEt-XDZmRFvSwxl4AaABAg": "нет текста ролика, спорная тема",
   "Ugy3eIX1oOQJMgx_GXh4AaABAg": "непонятно к чему, нет текста ролика",
-  "UgzqxJ4dFSf19ngDN6h4AaABAg": "нет текста ролика, коротко без темы"
+  "UgzqxJ4dFSf19ngDN6h4AaABAg": "нет текста ролика, коротко без темы",
+  "UgxuvhopD0DLRFbrKvh4AaABAg": "короткий_комментарий_без_вопроса",
+  "UgwePAhn1PGXt0YkNQB4AaABAg": "короткая_реакция_без_транскрипта",
+  "UgyfX0mDbh0YIPejPbN4AaABAg": "вопрос_про_сюжет_без_транскрипта",
+  "UgxX-DKfgiE0DjCXcYR4AaABAg": "короткая_реакция",
+  "UgwiAM-Gt9xhORIYIW14AaABAg": "шутка_без_транскрипта",
+  "UgyOBzK5gQdM3nYsdAF4AaABAg": "короткая_реакция",
+  "Ugy-FftOeluM4b5UhJJ4AaABAg": "короткая_реакция"
  },
  "replied": [
   {
