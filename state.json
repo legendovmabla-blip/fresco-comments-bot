@@ -4785,7 +4785,12 @@
   "UgyCzvxaCfC5pmJnwmR4AaABAg": "не_удалось_записать_файл_ответа",
   "Ugyr1IgGAFayXoN_9px4AaABAg": "грубый_коммент_без_контекста_ролика",
   "Ugzw0UrUNx6UtnhDwL54AaABAg": "нет_транскрипта_ролика_ответ_был_бы_догадкой",
-  "Ugxe3TxoM58TiVnUnFZ4AaABAg": "нет_транскрипта_ролика_ответ_был_бы_догадкой"
+  "Ugxe3TxoM58TiVnUnFZ4AaABAg": "нет_транскрипта_ролика_ответ_был_бы_догадкой",
+  "UgwOy-ssg8NpjGPtU8Z4AaABAg": "пустой_комментарий_без_контекста",
+  "Ugxsuf4NkBon0hIXAj14AaABAg": "пустой_текст",
+  "UgwAXWFUjlIgAQAtq654AaABAg": "нет_транскрипта_односложная_реакция",
+  "UgxHd9be1wm3t8ecuXx4AaABAg": "нет_транскрипта_неясный_контекст",
+  "Ugx06_xipGZ35XkJiIF4AaABAg": "вопрос_не_по_теме_нет_транскрипта"
  },
  "replied": [
   {
