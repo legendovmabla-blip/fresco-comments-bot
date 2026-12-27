@@ -4509,7 +4509,11 @@
   "UgzEfbZSPMS5Uadt9394AaABAg": "пустая_похвала",
   "UgwPwpAgNhaRRlKmqqR4AaABAg": "нет_текста_ролика_риск",
   "Ugw68Rs_UlPlrvRqb514AaABAg": "нет_текста_ролика_нельзя_судить_о_событии",
-  "UgzoW8KbBjyTas1cPx94AaABAg": "одобрение насилия, нет текста ролика"
+  "UgzoW8KbBjyTas1cPx94AaABAg": "одобрение насилия, нет текста ролика",
+  "Ugx1ZFHn64jql9xMUsx4AaABAg": "нет_текста_ролика_короткое_мнение",
+  "UgxHf3z5WDCyKr1LA5J4AaABAg": "нет_текста_ролика_спор_о_насилии_между_полами",
+  "UgwO9COaq3EC_ggy2AR4AaABAg": "нет_текста_ролика_детали_сюжета_неизвестны",
+  "UgwDvQTtwfDpY4vI4yV4AaABAg": "пустой_комментарий"
  },
  "replied": [
   {
