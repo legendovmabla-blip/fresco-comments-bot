@@ -4773,7 +4773,16 @@
   "UgymhouiIEyyPwNI9eN4AaABAg": "пустой_комментарий",
   "Ugxvzye29epxJnwDHxR4AaABAg": "одно_слово",
   "UgxT0TE9E9jIOu7Z2Hl4AaABAg": "шутка_про_насилие",
-  "UgxPEiLX-X5zBOFt6ER4AaABAg": "нет_текста_ролика_сомнение"
+  "UgxPEiLX-X5zBOFt6ER4AaABAg": "нет_текста_ролика_сомнение",
+  "UgzG7-f5WXZARgTuBHF4AaABAg": "короткий_комментарий_без_транскрипта",
+  "Ugx3B0817lsO7itPSL54AaABAg": "пустая_похвала",
+  "Ugy_4on_GWXqZGLLtnR4AaABAg": "смайлик_без_содержания",
+  "UgwQ26QB1kxWd-9R9wR4AaABAg": "гендерный_спор_нет_транскрипта",
+  "UgxO_Kec9NRrd1gqlfB4AaABAg": "оскорбительный_гендерный_выпад",
+  "UgwCChJFWgVlUD4E2ud4AaABAg": "короткий_комментарий_без_транскрипта",
+  "UgxbuL7eH9ET9oRP7G94AaABAg": "призыв_к_насилию",
+  "UgxgM5LkhHM11XVllYx4AaABAg": "не_удалось_записать_файл_ответа",
+  "UgyCzvxaCfC5pmJnwmR4AaABAg": "не_удалось_записать_файл_ответа"
  },
  "replied": [
   {
