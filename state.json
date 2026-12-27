@@ -4794,7 +4794,13 @@
   "Ugw2oO-73vwVAuSrL2h4AaABAg": "нет_текста_ролика_неясно_о_чём_оценка",
   "UgyfFMzVxmMPyM2B13N4AaABAg": "нет_текста_ролика_нельзя_проверить_детали_про_насилие",
   "UgwU9PPYaqxBvMsXD-d4AaABAg": "нет_текста_ролика_нельзя_ответить_по_сути",
-  "UgxUBMyDucskDEn9ShN4AaABAg": "нет_транскрипта_и_нет_содержания"
+  "UgxUBMyDucskDEn9ShN4AaABAg": "нет_транскрипта_и_нет_содержания",
+  "UgwEnIIaHLggLc8k9e14AaABAg": "нет_транскрипта_шутка_без_контекста",
+  "Ugy3vteDJJsVDpCcwYZ4AaABAg": "нет_транскрипта_личное_замечание",
+  "UgykJAZfUlfiBsF7GVl4AaABAg": "пустой_комментарий",
+  "UgyXnNgKRvHDnn3KZUB4AaABAg": "пустой_комментарий",
+  "UgzttCNGrSLH5cqcu3d4AaABAg": "нет_транскрипта_неясный_комментарий",
+  "UgzZr4prLalDLdHLToV4AaABAg": "нет_транскрипта_короткий_голос"
  },
  "replied": [
   {
