@@ -4741,7 +4741,10 @@
   "Ugy8_x2XxWn5ftW2hCZ4AaABAg": "пустая_похвала",
   "UgzEpcI4eDawF09-Opl4AaABAg": "нет_текста_ролика_неясный_контекст",
   "UgzELIhBDtHmWtWevvR4AaABAg": "короткое_согласие_без_контекста_ролика",
-  "Ugw_2fNUtx6QWTUd0YF4AaABAg": "эмодзи"
+  "Ugw_2fNUtx6QWTUd0YF4AaABAg": "эмодзи",
+  "UgzIjSRcUDudQv1cnvl4AaABAg": "пустой_комментарий_без_контекста_ролика",
+  "UgxSQv10oribwqjQ9rd4AaABAg": "шутка_без_контекста_ролика",
+  "Ugx6pudPIsVLmNfFDbt4AaABAg": "шутка_про_насилие_без_контекста_ролика"
  },
  "replied": [
   {
