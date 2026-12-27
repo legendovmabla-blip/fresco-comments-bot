@@ -4790,7 +4790,10 @@
   "Ugxsuf4NkBon0hIXAj14AaABAg": "пустой_текст",
   "UgwAXWFUjlIgAQAtq654AaABAg": "нет_транскрипта_односложная_реакция",
   "UgxHd9be1wm3t8ecuXx4AaABAg": "нет_транскрипта_неясный_контекст",
-  "Ugx06_xipGZ35XkJiIF4AaABAg": "вопрос_не_по_теме_нет_транскрипта"
+  "Ugx06_xipGZ35XkJiIF4AaABAg": "вопрос_не_по_теме_нет_транскрипта",
+  "Ugw2oO-73vwVAuSrL2h4AaABAg": "нет_текста_ролика_неясно_о_чём_оценка",
+  "UgyfFMzVxmMPyM2B13N4AaABAg": "нет_текста_ролика_нельзя_проверить_детали_про_насилие",
+  "UgwU9PPYaqxBvMsXD-d4AaABAg": "нет_текста_ролика_нельзя_ответить_по_сути"
  },
  "replied": [
   {
