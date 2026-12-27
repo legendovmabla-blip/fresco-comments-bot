@@ -5010,7 +5010,9 @@
   "Ugyc1PrkM2Zzc4gf8v54AaABAg": "нет_транскрипта_односложный",
   "UgxBN53ZhThtIZ0FRO54AaABAg": "нет_транскрипта_неясный_вопрос",
   "UgzlBZPlo3koMJEtDPx4AaABAg": "нет_текста_ролика_сюжет_неизвестен",
-  "Ugy0AVm4B6_u9iK27Y94AaABAg": "нет_текста_ролика_короткий_комментарий"
+  "Ugy0AVm4B6_u9iK27Y94AaABAg": "нет_текста_ролика_короткий_комментарий",
+  "UgyqIukliMIw4I6heS54AaABAg": "пустой_комментарий_без_контекста",
+  "UgxwBVCVaK6qNwr73Nd4AaABAg": "пустой_комментарий_без_контекста"
  },
  "replied": [
   {
