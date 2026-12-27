@@ -4744,7 +4744,12 @@
   "Ugw_2fNUtx6QWTUd0YF4AaABAg": "эмодзи",
   "UgzIjSRcUDudQv1cnvl4AaABAg": "пустой_комментарий_без_контекста_ролика",
   "UgxSQv10oribwqjQ9rd4AaABAg": "шутка_без_контекста_ролика",
-  "Ugx6pudPIsVLmNfFDbt4AaABAg": "шутка_про_насилие_без_контекста_ролика"
+  "Ugx6pudPIsVLmNfFDbt4AaABAg": "шутка_про_насилие_без_контекста_ролика",
+  "UgzcGqBtgGgsUl9vFj54AaABAg": "нет_текста_ролика_неясный_тезис",
+  "UgxDvDLFlLUEbPO0wpV4AaABAg": "нет_текста_ролика_спорная_тема_насилия",
+  "UgzAUI7LbMRcG8Fto_Z4AaABAg": "пустой_комментарий_смайлики",
+  "UgyKJ83lUqoyPLEXEe94AaABAg": "одобрение_насилия_без_контекста",
+  "UgyiZ-IE8t_ymxWsbYR4AaABAg": "шутка_не_по_теме"
  },
  "replied": [
   {
