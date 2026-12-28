@@ -5662,7 +5662,10 @@
   "Ugzh-1BHzc6m8WWLPyV4AaABAg": "нет_текста_ролика_тема_насилия_спорная",
   "UgwAWP2Nuif6M2eR4Y54AaABAg": "нет_текста_ролика_неясно_о_чем_речь",
   "UgyQ3TUzVrdtdsF4s0d4AaABAg": "нет_текста_ролика_пустой_комментарий",
-  "UgyLoS-20wdySO_-ikF4AaABAg": "нет_текста_ролика_неуместная_шутка"
+  "UgyLoS-20wdySO_-ikF4AaABAg": "нет_текста_ролика_неуместная_шутка",
+  "Ugy_4JxrJLcpyZc5BG94AaABAg": "короткий_комментарий_без_контекста_ролика",
+  "UgzPhekoV3rt3udiKI54AaABAg": "сленг_без_темы",
+  "UgzxU_agRgdxd8-Hijp4AaABAg": "нет_текста_ролика_неясно_о_чем"
  },
  "replied": [
   {
