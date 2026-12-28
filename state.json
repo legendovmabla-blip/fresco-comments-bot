@@ -5385,7 +5385,10 @@
   "UgwD8Cag9uewQmNZS5p4AaABAg": "пустой_смайлики",
   "UgyBEN2JSiuaQ-bY8Pt4AaABAg": "мат, нет текста ролика",
   "UgxKKORa2TQGx-wYbFh4AaABAg": "пустой комментарий, нет текста ролика",
-  "Ugw4R8VcvScjIUhMPBN4AaABAg": "неясный_короткий_комментарий_без_контекста_ролика"
+  "Ugw4R8VcvScjIUhMPBN4AaABAg": "неясный_короткий_комментарий_без_контекста_ролика",
+  "Ugzeal1VSckmhUM8bVR4AaABAg": "пустой_комментарий",
+  "UgwpV1_GqWUVFheSh314AaABAg": "нет_текста_ролика_односложный",
+  "Ugze8DQLKjpwwYCrLFt4AaABAg": "нет_текста_ролика_призыв_к_насилию"
  },
  "replied": [
   {
