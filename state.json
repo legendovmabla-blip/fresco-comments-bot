@@ -5570,7 +5570,12 @@
   "UgwDi8MS7UHMBUV9BkB4AaABAg": "нет_текста_речи_ролика_нельзя_ответить_по_сути",
   "UgxxFWsVIy6HL-XJ4wF4AaABAg": "пустая_реакция_без_вопроса",
   "Ugy_YGMONdUCl6NmONl4AaABAg": "нет_текста_ролика_и_неясный_контекст",
-  "UgxApJfsr0tty-RLJu94AaABAg": "пустой_комментарий_смайлики"
+  "UgxApJfsr0tty-RLJu94AaABAg": "пустой_комментарий_смайлики",
+  "UgwHf5wawK4NWm-vmDJ4AaABAg": "no_transcript_ambiguous",
+  "UgzmkWamm9AIkrbo7ml4AaABAg": "no_transcript_violence_topic",
+  "UgydUe2omhgmNzNXqSx4AaABAg": "no_transcript_threat_like",
+  "UgxpxLg7C3NOSY7jz4J4AaABAg": "no_transcript_joke",
+  "Ugz6S7ZuRsCnRH8cVP54AaABAg": "no_transcript_violence_advocacy"
  },
  "replied": [
   {
