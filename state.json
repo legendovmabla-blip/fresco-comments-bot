@@ -5434,7 +5434,12 @@
   "UgwY_pD73V1vsken5Ft4AaABAg": "нет_текста_ролика_неясно_о_ком_речь",
   "UgxpcE6YRzXcnEj6vfV4AaABAg": "нет_текста_ролика_неясен_контекст",
   "UgzwDbpZUHvQXUhsAbZ4AaABAg": "нет_текста_ролика_и_неясен_контекст",
-  "UgzbbI_8DF7svmu8PJx4AaABAg": "не_по_теме_нет_транскрипта"
+  "UgzbbI_8DF7svmu8PJx4AaABAg": "не_по_теме_нет_транскрипта",
+  "Ugx_wuft5LQm8JNmS4R4AaABAg": "коротко_без_вопроса_нет_транскрипта",
+  "UgynaE2XOyxR7N9cUkx4AaABAg": "пустой_комментарий_нет_транскрипта",
+  "UgyIa_3F5p13Td5h_8F4AaABAg": "только_эмодзи",
+  "UgzCj2EVu4jloaIlaNl4AaABAg": "нет_транскрипта_суть_ролика_неизвестна",
+  "UgxBfmxM22-MpICFdkh4AaABAg": "нет_транскрипта_суть_ролика_неизвестна"
  },
  "replied": [
   {
