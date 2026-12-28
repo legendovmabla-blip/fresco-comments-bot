@@ -5910,7 +5910,10 @@
   "Ugyf3mssT2LU0zaoz4J4AaABAg": "пустой_одобрительный_коммент_без_транскрипта",
   "Ugxh6nmUH5gJlcR4hZB4AaABAg": "нет_транскрипта_неясный_комментарий",
   "UgzcWU97TNdKxhIU2z14AaABAg": "нет_транскрипта_односложный_комментарий",
-  "UgxlSMiwhz-rzITw1ol4AaABAg": "только_смайлики"
+  "UgxlSMiwhz-rzITw1ol4AaABAg": "только_смайлики",
+  "Ugy8q-TfA11eqDn91Ih4AaABAg": "нет_текста_ролика_нельзя_ответить_по_сути",
+  "UgzoEhZJO2NOWi2djjV4AaABAg": "пустой_комментарий",
+  "UgxgRcBffb2PuVvRC5N4AaABAg": "пустой_комментарий"
  },
  "replied": [
   {
