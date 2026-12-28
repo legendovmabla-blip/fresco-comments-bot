@@ -5412,7 +5412,12 @@
   "Ugw0MAQOlVbdp-vjQCF4AaABAg": "пустой_комплимент_нет_текста_ролика",
   "Ugyhugi8_L6sfhhSt014AaABAg": "нет_текста_ролика_эмоциональная_оценка",
   "Ugxn_POiw-rW3f4hM4l4AaABAg": "нет_текста_ролика_запись_ответа_запрещена",
-  "UgwsbreLcUdPi4ruDLx4AaABAg": "нет_текста_ролика_запись_ответа_запрещена"
+  "UgwsbreLcUdPi4ruDLx4AaABAg": "нет_текста_ролика_запись_ответа_запрещена",
+  "Ugy5zU6-X7n6HETEdoh4AaABAg": "пустая_похвала_без_транскрипта",
+  "UgyEuXPsYE9aezcBiK14AaABAg": "короткая_реакция_без_транскрипта",
+  "UgwChODjcAZ06oKfcml4AaABAg": "нет_транскрипта_контекст_ролика_неизвестен",
+  "UgxK_Or9noWDK9gkU-t4AaABAg": "неразборчивый_текст_без_транскрипта",
+  "UgwElmQyOWmPnCXBV1l4AaABAg": "пустая_похвала_без_транскрипта"
  },
  "replied": [
   {
