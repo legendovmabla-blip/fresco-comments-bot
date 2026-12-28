@@ -5326,7 +5326,9 @@
   "UgwmLycJ_HeImLk35_B4AaABAg": "нет_текста_ролика_неясный_контекст",
   "UgyFAl5Q0dCCm833BPN4AaABAg": "односложный_комментарий_нет_текста_ролика",
   "Ugz4-EGw2pGMpX0kmLt4AaABAg": "нет_текста_ролика_неясный_контекст",
-  "Ugz82BqJrMlkbNI9fS54AaABAg": "только_эмодзи_без_текста"
+  "Ugz82BqJrMlkbNI9fS54AaABAg": "только_эмодзи_без_текста",
+  "UgygEMTreG_o9zkEmU14AaABAg": "нет_транскрипта_короткий_комментарий",
+  "UgwLPIA2fYnuff4BAnR4AaABAg": "пустой_комментарий_без_транскрипта"
  },
  "replied": [
   {
