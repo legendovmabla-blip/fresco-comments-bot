@@ -5680,7 +5680,10 @@
   "UgyFQo1WgTW4nsny9pF4AaABAg": "нет_текста_ролика_пустой_комментарий",
   "UgxF27kjMT70KAikdc54AaABAg": "нет_текста_ролика_нет_смысла",
   "UgxP4oytOfHw9kJg29J4AaABAg": "нет_текста_ролика_пустой_комментарий",
-  "Ugz5y91FkLvkFQFY6FR4AaABAg": "нет_текста_ролика_неясен_контекст"
+  "Ugz5y91FkLvkFQFY6FR4AaABAg": "нет_текста_ролика_неясен_контекст",
+  "UgwZVK9zcYGHM1Pc2xB4AaABAg": "короткий_комментарий_без_контекста_нет_текста_ролика",
+  "UgwFn-MOIaI8cW4aacZ4AaABAg": "короткий_комментарий_без_контекста_нет_текста_ролика",
+  "UgxykJ2UtrfNlPvZh7F4AaABAg": "пустой_комментарий"
  },
  "replied": [
   {
