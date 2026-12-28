@@ -5670,7 +5670,12 @@
   "UgwiGXFYOySWUQD0b0J4AaABAg": "пустой_комментарий",
   "UgygTlPNG0GbdGaWLlF4AaABAg": "нет_транскрипта_насилие",
   "UgwG0dK2vk4TbmDJbyV4AaABAg": "нет_транскрипта_спор_о_насилии",
-  "Ugyc8ldf3A4wGlYnfbF4AaABAg": "нет_транскрипта_одобрение_насилия"
+  "Ugyc8ldf3A4wGlYnfbF4AaABAg": "нет_транскрипта_одобрение_насилия",
+  "UgzgQQXHUeRZB6GACLV4AaABAg": "нет_текста_ролика_эмоциональная_реакция",
+  "UgzC1z0VArtMeCpG0M14AaABAg": "короткая_реакция_без_текста_ролика",
+  "Ugy3wlXJ-yFivD8KmSt4AaABAg": "нет_текста_ролика_догадка",
+  "Ugxt2OYlxgRO2P_QdFN4AaABAg": "короткая_реакция_без_текста_ролика",
+  "UgxxxvNDJDPFHIUb51t4AaABAg": "короткая_реакция_смайлики"
  },
  "replied": [
   {
