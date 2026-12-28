@@ -5340,7 +5340,9 @@
   "Ugw1xpgTuHKdVaZDpV94AaABAg": "нет_транскрипта_неясно_о_чём_ролик",
   "UgxQ_ceZg1cxpzM_VGB4AaABAg": "нет_транскрипта_вопрос_про_контекст_ролика",
   "UgywUvVH1_XY1E0YqfJ4AaABAg": "no_transcript_ambiguous",
-  "Ugxs1nF1YhvhiJMiO4t4AaABAg": "no_transcript_context_request"
+  "Ugxs1nF1YhvhiJMiO4t4AaABAg": "no_transcript_context_request",
+  "UgyzCKNztCbOjdMaEqR4AaABAg": "нет_текста_ролика_неясно_о_чём_речь",
+  "UgxYzLVjliXBRunCrYx4AaABAg": "нет_текста_ролика_пустой_комментарий"
  },
  "replied": [
   {
