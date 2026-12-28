@@ -5483,7 +5483,13 @@
   "UgxnlsTQsyF69ni1cAR4AaABAg": "пустой_комплимент_без_транскрипта",
   "UgxK0hfhBQcFXx_sPiN4AaABAg": "нет текста ролика, не ясно о чём речь, безопаснее пропустить",
   "Ugy2n5FYFkKairXiSHh4AaABAg": "пустой короткий комментарий, нет текста ролика",
-  "UgwOzX-SX97HoXIISlV4AaABAg": "пустая_похвала_без_вопроса"
+  "UgwOzX-SX97HoXIISlV4AaABAg": "пустая_похвала_без_вопроса",
+  "Ugy6A77dQu8h2UHaY0x4AaABAg": "нет_текста_ролика_короткий_комментарий",
+  "UgxCBIL3Kd8b65KA89N4AaABAg": "нет_текста_ролика_короткий_комментарий",
+  "UgxKujFDY2jJTSiXhvh4AaABAg": "пустой_комментарий",
+  "UgzSx-eh6nVHbfx_Yix4AaABAg": "нет_текста_ролика_неясный_комментарий",
+  "UgwgO_cIqcoeQbrALxh4AaABAg": "только_смайлики",
+  "Ugxp3bT2_1v8umKX-jV4AaABAg": "пустой_текст"
  },
  "replied": [
   {
