@@ -5846,7 +5846,11 @@
   "UgwUprW3GlZQIIPkmph4AaABAg": "неясный контекст, нет текста ролика",
   "Ugw46ciuADD1WdzAzkl4AaABAg": "пустой_ответ_без_контекста",
   "UgzHsiWkxBWq_hASNx14AaABAg": "неясный_контекст_без_транскрипта_и_пустой_комментарий",
-  "Ugw4zX4xjZF3MfNbQRF4AaABAg": "только_эмодзи"
+  "Ugw4zX4xjZF3MfNbQRF4AaABAg": "только_эмодзи",
+  "UgxqUGIqsEfNJGkX3Kt4AaABAg": "эмодзи",
+  "Ugwub584uwjkmdE0j6l4AaABAg": "нет текста ролика, общий комментарий",
+  "UgwZn3K9yyKENTJY2ht4AaABAg": "пустая реплика",
+  "UgyGsqi_CludNfY33zF4AaABAg": "пустая реплика"
  },
  "replied": [
   {
