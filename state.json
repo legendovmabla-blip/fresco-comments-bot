@@ -5344,7 +5344,8 @@
   "UgyzCKNztCbOjdMaEqR4AaABAg": "нет_текста_ролика_неясно_о_чём_речь",
   "UgxYzLVjliXBRunCrYx4AaABAg": "нет_текста_ролика_пустой_комментарий",
   "UgxlotwpoZa1JWa7FPR4AaABAg": "пустой_комментарий_смайлики",
-  "UgwoqMZjmBp_IDuk4Qd4AaABAg": "короткий ответ без контекста, нет транскрипта ролика"
+  "UgwoqMZjmBp_IDuk4Qd4AaABAg": "короткий ответ без контекста, нет транскрипта ролика",
+  "UgxpjTc1qwBKNAWvCy14AaABAg": "нет_текста_ролика_контекст_неясен"
  },
  "replied": [
   {
