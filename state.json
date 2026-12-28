@@ -5622,7 +5622,10 @@
   "UgwtvBUdD1likMQ0N7d4AaABAg": "пустой_комплимент_без_контекста_ролика",
   "Ugzh-64cGGmh0ObF9r14AaABAg": "эмоция_без_вопроса_нет_текста_ролика",
   "Ugw5L2AL9zAop847Ra94AaABAg": "неясная_шутка_нет_текста_ролика",
-  "UgzwBcmL23Sz0VkSUVJ4AaABAg": "похвала_без_вопроса_нет_текста_ролика"
+  "UgzwBcmL23Sz0VkSUVJ4AaABAg": "похвала_без_вопроса_нет_текста_ролика",
+  "UgzUY1KcL9_GAPhvEYZ4AaABAg": "нет_текста_ролика_неясно_о_чём_ответ",
+  "Ugxv81U2BaNa2PF6wuJ4AaABAg": "нет_текста_ролика_риск_неверного_ответа",
+  "UgzvY7rvuONu1OTPYkd4AaABAg": "пустой_комментарий"
  },
  "replied": [
   {
