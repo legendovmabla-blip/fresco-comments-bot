@@ -5844,7 +5844,8 @@
   "UgyprjnTEPwI19zlEGh4AaABAg": "нет_контекста_ролика_мат",
   "UgzKix0nV0S-qo6EWmx4AaABAg": "короткое одобрение, нет текста ролика",
   "UgwUprW3GlZQIIPkmph4AaABAg": "неясный контекст, нет текста ролика",
-  "Ugw46ciuADD1WdzAzkl4AaABAg": "пустой_ответ_без_контекста"
+  "Ugw46ciuADD1WdzAzkl4AaABAg": "пустой_ответ_без_контекста",
+  "UgzHsiWkxBWq_hASNx14AaABAg": "неясный_контекст_без_транскрипта_и_пустой_комментарий"
  },
  "replied": [
   {
