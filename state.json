@@ -6262,7 +6262,10 @@
   "Ugzr89pvaSotjKWUn9d4AaABAg": "пустой_комментарий",
   "UgyceH_o9jOJcScXQu94AaABAg": "шутка_без_текста_ролика",
   "UgyO_5SIbBdWuZrUEgB4AaABAg": "нет_текста_ролика_неясен_вопрос",
-  "UgzYkBHlAtA5-Dg2LA94AaABAg": "одобрение_насилия_нет_текста_ролика"
+  "UgzYkBHlAtA5-Dg2LA94AaABAg": "одобрение_насилия_нет_текста_ролика",
+  "UgzQyCWUvTCMArexe8R4AaABAg": "пустой_комментарий_без_смысла",
+  "UgzYoncjxe6xV_zFtj54AaABAg": "нет_текста_ролика_нечего_добавить",
+  "UgwkYIC6fPA-FtRxDe94AaABAg": "нет_текста_ролика_контекст_неясен"
  },
  "replied": [
   {
