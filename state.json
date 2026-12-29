@@ -6303,7 +6303,12 @@
   "Ugw-N4q3YNoWJ1rH7Zp4AaABAg": "нет_транскрипта_нет_содержания",
   "UgwiVWJxzNGFjdK11YJ4AaABAg": "нет_транскрипта_неясно_о_ком_вопрос",
   "Ugz5M3GM8dicAc7Czyt4AaABAg": "нет_текста_ролика_неясно_о_чем_речь",
-  "UgwWJ8PDfwxblSKaA5x4AaABAg": "нет_текста_ролика_пословица_без_контекста"
+  "UgwWJ8PDfwxblSKaA5x4AaABAg": "нет_текста_ролика_пословица_без_контекста",
+  "UgxE29IsqA9J5Sk1eQN4AaABAg": "пустой_комментарий_смайлики",
+  "UgxEQSOdvVW1I5gOrwJ4AaABAg": "нет_текста_ролика_оскорбление",
+  "UgzSM5JPXw88abFmJdt4AaABAg": "пустой_комментарий",
+  "UgxsG8JQpSUG1bZOAz54AaABAg": "нет_текста_ролика_неясный_комментарий",
+  "UgyXoJ6Sg2FNdrMOFGd4AaABAg": "нет_текста_ролика_тема_насилия_сомнение"
  },
  "replied": [
   {
