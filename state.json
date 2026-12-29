@@ -6387,7 +6387,10 @@
   "UgwDfOjjypFXPFSKZzx4AaABAg": "короткая_похвала_без_текста_ролика",
   "UgxnKlNQ2ktWGfQpdvt4AaABAg": "только_смайлики",
   "UgyFAnw43Qn0rNOsYWN4AaABAg": "пустой_комментарий",
-  "UgwxFt9_G8IR9SbslSt4AaABAg": "короткая_реплика_без_вопроса_и_нет_текста_ролика"
+  "UgwxFt9_G8IR9SbslSt4AaABAg": "короткая_реплика_без_вопроса_и_нет_текста_ролика",
+  "UgxNrRsKPmiSi8OzCjh4AaABAg": "нет_транскрипта_неясно_о_чём_ролик",
+  "UgySri0Dd33tScPfWTN4AaABAg": "пустой_комментарий_нет_транскрипта",
+  "Ugy9esBYDah9EWakIK94AaABAg": "похвала_нет_транскрипта"
  },
  "replied": [
   {
