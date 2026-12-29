@@ -6418,7 +6418,9 @@
   "UgyIRsLZLglwpnTbVdp4AaABAg": "нет_текста_ролика_и_пустая_реплика",
   "Ugxt7heOj8Qr2aIkiDR4AaABAg": "нет_текста_ролика_не_понятен_контекст",
   "UgxH_hAWjhuE7H_hD5N4AaABAg": "только_смайлики",
-  "Ugwl1YgyMA8Dh3PlR7p4AaABAg": "пустой_комментарий_без_вопроса"
+  "Ugwl1YgyMA8Dh3PlR7p4AaABAg": "пустой_комментарий_без_вопроса",
+  "UgxuacWRqrY-8QK6Nbd4AaABAg": "нет_транскрипта_и_пустой_комментарий",
+  "UgzLCYg1m0y-IKP0kdB4AaABAg": "нет_транскрипта_гендерный_выпад"
  },
  "replied": [
   {
