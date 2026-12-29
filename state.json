@@ -6040,7 +6040,12 @@
   "Ugx6oPxlj6FRE1aY1sN4AaABAg": "нет_текста_ролика_и_нет_вопроса",
   "Ugwix_i1kHFySEp37qp4AaABAg": "только_смайлики",
   "UgyJGehHGvwe4a9IkE14AaABAg": "нет_текста_ролика_неясно_о_чём_спор",
-  "Ugy7dpq73Lc6dU_4CG94AaABAg": "короткая_похвала_без_вопроса"
+  "Ugy7dpq73Lc6dU_4CG94AaABAg": "короткая_похвала_без_вопроса",
+  "UgxtFVNNiPb4Ygj4paV4AaABAg": "пустой_комментарий",
+  "UgxlRMz8ppAp8dSUJI54AaABAg": "пустой_текст",
+  "Ugy4yP-7PHoYw1NZnNF4AaABAg": "одобрение_без_контекста_нет_транскрипта",
+  "UgzKbszFJeMKMFyfRH54AaABAg": "похвала_без_контекста_нет_транскрипта",
+  "UgzHySMZjFwKA1wI0O54AaABAg": "пустой_текст"
  },
  "replied": [
   {
