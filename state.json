@@ -6414,7 +6414,10 @@
   "UgxZIENc7QDKqizVOld4AaABAg": "похвала, нет текста ролика",
   "Ugw1JRJol9Pw77SbZjN4AaABAg": "шутка про насилие, нет текста ролика",
   "Ugzqa6PISwj6Do0S7Fd4AaABAg": "нет_текста_ролика_и_комментарий_расплывчатый",
-  "UgxgPnfurjR9z97NvWZ4AaABAg": "пустой_комментарий"
+  "UgxgPnfurjR9z97NvWZ4AaABAg": "пустой_комментарий",
+  "UgyIRsLZLglwpnTbVdp4AaABAg": "нет_текста_ролика_и_пустая_реплика",
+  "Ugxt7heOj8Qr2aIkiDR4AaABAg": "нет_текста_ролика_не_понятен_контекст",
+  "UgxH_hAWjhuE7H_hD5N4AaABAg": "только_смайлики"
  },
  "replied": [
   {
