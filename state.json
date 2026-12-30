@@ -6668,7 +6668,9 @@
   "UgyVGxStlBpWm7ckxvh4AaABAg": "нет текста ролика, мат, риск неверного ответа",
   "UgxJJ2URgPOh8i_inJJ4AaABAg": "нет текста ролика, одобрение насилия, риск неверного ответа",
   "UgxMANuLPCGYtqmjdap4AaABAg": "пустой_комментарий_да",
-  "UgxiaXSjRra6nwVgDhR4AaABAg": "нет_транскрипта_контекст_неясен"
+  "UgxiaXSjRra6nwVgDhR4AaABAg": "нет_транскрипта_контекст_неясен",
+  "UgynkMeURjR9yioS58N4AaABAg": "короткий_комментарий_без_контекста_нет_транскрипта",
+  "Ugw93d9cbazZ2Nj59ut4AaABAg": "пустая_реакция_нет_транскрипта"
  },
  "replied": [
   {
