@@ -6527,7 +6527,10 @@
   "Ugy-xmGgLcdmiChm6bt4AaABAg": "короткая реакция без содержания",
   "Ugwm3JMX5wPRCVZmvAR4AaABAg": "нет транскрипта, непонятно содержание ролика",
   "UgwXDn3O3diK_vfLem54AaABAg": "нет_текста_ролика_неясный_выпад",
-  "Ugz4YM2AU85T9oaDakp4AaABAg": "пустой_комментарий_без_контекста"
+  "Ugz4YM2AU85T9oaDakp4AaABAg": "пустой_комментарий_без_контекста",
+  "UgyznVJdHDs39DNnNqV4AaABAg": "нет_текста_ролика_неясно_о_чём_речь",
+  "UgxhPy_FWoysvpwQvhB4AaABAg": "пустой_комментарий",
+  "UgyOmsDLGEH3KOEEaTF4AaABAg": "не_удалось_записать_файл_ответа_нет_текста_ролика"
  },
  "replied": [
   {
