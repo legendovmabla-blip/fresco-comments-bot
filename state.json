@@ -6664,7 +6664,9 @@
   "Ugzkrzebk_-yii6aPxp4AaABAg": "пустая похвала, нет текста ролика",
   "UgwJnBx39Are3lAgE914AaABAg": "нет_текста_ролика_контекст_неясен",
   "Ugx0wNkop9H3ChYzhAd4AaABAg": "пустой ответ Да",
-  "UgywN6NDerncQ0G478B4AaABAg": "нет текста ролика, не удалось записать файл ответа"
+  "UgywN6NDerncQ0G478B4AaABAg": "нет текста ролика, не удалось записать файл ответа",
+  "UgyVGxStlBpWm7ckxvh4AaABAg": "нет текста ролика, мат, риск неверного ответа",
+  "UgxJJ2URgPOh8i_inJJ4AaABAg": "нет текста ролика, одобрение насилия, риск неверного ответа"
  },
  "replied": [
   {
