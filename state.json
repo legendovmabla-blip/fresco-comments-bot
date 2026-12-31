@@ -6715,7 +6715,10 @@
   "UgwfV0nX-TcVukW8ZfV4AaABAg": "нет текста ролика, спорное утверждение",
   "UgyAzsZEXKBOwWa9jbl4AaABAg": "нет текста ролика, не ясно содержание",
   "UgwnJquIgWJ69SzjusF4AaABAg": "нет транскрипта, неясно что имеется в виду, риск одобрить насилие",
-  "Ugzo1WSLe8VSFDG4Yt94AaABAg": "односложный ответ без транскрипта ролика"
+  "Ugzo1WSLe8VSFDG4Yt94AaABAg": "односложный ответ без транскрипта ролика",
+  "UgybFHL3DtHKOwl2rmx4AaABAg": "нет_текста_ролика_неясно_о_чём_реплика",
+  "UgwI-NnBzl_P1PSPO7p4AaABAg": "нет_текста_ролика_неясная_отсылка",
+  "Ugx8OYyqELKPCSalTpl4AaABAg": "пустая_реплика"
  },
  "replied": [
   {
