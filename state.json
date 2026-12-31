@@ -6713,7 +6713,9 @@
   "UgwzhlS7JbxATQeShKN4AaABAg": "пустая похвала",
   "UgzEq9iG_bfeSX1MK_N4AaABAg": "оценка сюжета без текста ролика, риск",
   "UgwfV0nX-TcVukW8ZfV4AaABAg": "нет текста ролика, спорное утверждение",
-  "UgyAzsZEXKBOwWa9jbl4AaABAg": "нет текста ролика, не ясно содержание"
+  "UgyAzsZEXKBOwWa9jbl4AaABAg": "нет текста ролика, не ясно содержание",
+  "UgwnJquIgWJ69SzjusF4AaABAg": "нет транскрипта, неясно что имеется в виду, риск одобрить насилие",
+  "Ugzo1WSLe8VSFDG4Yt94AaABAg": "односложный ответ без транскрипта ролика"
  },
  "replied": [
   {
