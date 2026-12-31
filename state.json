@@ -6823,7 +6823,9 @@
   "UgwVnCXrDRW2YAZatkp4AaABAg": "нет_текста_ролика_контекст_неясен",
   "Ugyy93lnVotYrQJNdBV4AaABAg": "пустой_комментарий_без_смысла",
   "Ugyi6HyXsEsM0eN8kdh4AaABAg": "нет текста ролика, комментарий одобряет возможное насилие, безопаснее не отвечать",
-  "UgxJ5LfhRpyCf634AEd4AaABAg": "нет_текста_ролика_общий_комментарий"
+  "UgxJ5LfhRpyCf634AEd4AaABAg": "нет_текста_ролика_общий_комментарий",
+  "UgwO9RaFULXdSndU2fR4AaABAg": "пустая_похвала_без_текста_ролика",
+  "UgyXhUawzScBnV3pv2d4AaABAg": "похвала_без_текста_ролика_неясно_о_ком_речь"
  },
  "replied": [
   {
