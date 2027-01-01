@@ -6945,7 +6945,9 @@
   "Ugw2w72UdaZ2w-w8O254AaABAg": "нет_текста_ролика_нельзя_опереться_на_сюжет",
   "UgzyJGTgn2bYxMmonpZ4AaABAg": "пустой_комментарий_без_контекста",
   "UgySKGRev2Ezb7xUkSB4AaABAg": "нет_текста_ролика_неясно_о_чём_речь",
-  "UgyrO-pXT2UYOQ6eKHx4AaABAg": "односложный ответ без контекста, нет текста ролика"
+  "UgyrO-pXT2UYOQ6eKHx4AaABAg": "односложный ответ без контекста, нет текста ролика",
+  "Ugz6PSgW5OYkjQjApHx4AaABAg": "нет_транскрипта_неясный_контекст",
+  "Ugx9Hv5Ls_cXoO6adIp4AaABAg": "нет_транскрипта_неясный_контекст"
  },
  "replied": [
   {
