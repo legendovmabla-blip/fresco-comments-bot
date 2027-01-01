@@ -7024,7 +7024,10 @@
   "UgywsEKn9O7LACpGsHN4AaABAg": "нет текста ролика, ответ не на чем строить; запись файла ответа была запрещена",
   "UgwFTz8Bhtrm8cuZKzB4AaABAg": "нет_текста_ролика_комментарий_общий",
   "Ugx8U7TFrd9zy36ixj14AaABAg": "нет_текста_ролика_пустой_комментарий",
-  "UgwdydCI6AKasCWg0eJ4AaABAg": "нет_текста_ролика_нельзя_ответить_по_сути"
+  "UgwdydCI6AKasCWg0eJ4AaABAg": "нет_текста_ролика_нельзя_ответить_по_сути",
+  "Ugw1nKF2VSwLQ7r_HiZ4AaABAg": "нет_текста_ролика_контекст_неясен",
+  "Ugxaz3rRKet9g_IZ00B4AaABAg": "пустая_похвала",
+  "UgwFTubmstcCUg0oqNV4AaABAg": "пустая_похвала"
  },
  "replied": [
   {
