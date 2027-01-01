@@ -7003,7 +7003,10 @@
   "Ugx8BJOfw0JY-zoxr214AaABAg": "только_смайлики",
   "UgxBSGVfWSGGXKnBrRh4AaABAg": "нет_текста_речи_похвала_герою_ролика",
   "UgwFyFmPIWpwZzMEAxV4AaABAg": "пустой_комментарий",
-  "Ugz3uqMuK3vhBi6Bipd4AaABAg": "нет_текста_ролика_контекст_неясен"
+  "Ugz3uqMuK3vhBi6Bipd4AaABAg": "нет_текста_ролика_контекст_неясен",
+  "UgzAXYEhGLMcqZG8RvN4AaABAg": "пустой_комментарий_без_текста_ролика",
+  "UgxJf-lmTsavpxQQQ214AaABAg": "нет_текста_ролика_неясно_что_произошло",
+  "Ugxw8vp4nsJvfYHqDjJ4AaABAg": "шутка_не_по_теме"
  },
  "replied": [
   {
