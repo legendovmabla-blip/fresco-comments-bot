@@ -7039,7 +7039,9 @@
   "UgwQKzI5hPgk2yZSuJV4AaABAg": "пустой_комментарий",
   "UgzYTUxhM3GFl5CNR4F4AaABAg": "призыв_к_насилию_без_текста_ролика",
   "UgzAzBIANtyJEiP1NbN4AaABAg": "нет_текста_ролика_не_ясно_о_чем_сюжет",
-  "UgwS8mR5IyLGKqJIobh4AaABAg": "вопрос_о_сюжете_без_текста_ролика"
+  "UgwS8mR5IyLGKqJIobh4AaABAg": "вопрос_о_сюжете_без_текста_ролика",
+  "UgzoIxkq5xE7NaEFLAV4AaABAg": "нет_транскрипта_и_не_по_теме",
+  "UgwOOk8jEQu8MsQmrlF4AaABAg": "нет_транскрипта_короткий_комментарий"
  },
  "replied": [
   {
