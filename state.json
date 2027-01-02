@@ -7322,7 +7322,9 @@
   "UgzAiLWvOLLx_QEKDmV4AaABAg": "нет_текста_речи_ролика_риск_исказить_мысль",
   "Ugznl8YDjhEMX2_psot4AaABAg": "мат, нет текста ролика, неясный смысл",
   "UgxpAxB5STBoVPf5tHl4AaABAg": "пустой_комментарий_без_текста_ролика",
-  "UgwwKBN2Hr-lSL5j0Kl4AaABAg": "короткая_реакция_без_вопроса_и_нет_транскрипта"
+  "UgwwKBN2Hr-lSL5j0Kl4AaABAg": "короткая_реакция_без_вопроса_и_нет_транскрипта",
+  "UgyFWk-EkcIkw0HloS94AaABAg": "нет_транскрипта_неясный_вопрос",
+  "Ugy1TF1zQCj0nfqsK2B4AaABAg": "пустой_комментарий_без_транскрипта"
  },
  "replied": [
   {
