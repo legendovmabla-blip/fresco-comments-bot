@@ -7255,7 +7255,9 @@
   "UgzOUACoMGG2oeu2ZQh4AaABAg": "нет текста ролика, комментарий без предмета для ответа",
   "UgzXx3vDf5r4uNt_qQF4AaABAg": "нет транскрипта, суть ролика неизвестна",
   "UgzSBwpLKmUKE7FjrOF4AaABAg": "пустой_комментарий_без_контекста",
-  "Ugwx4P195w5nIHACiMJ4AaABAg": "смайлик_без_текста"
+  "Ugwx4P195w5nIHACiMJ4AaABAg": "смайлик_без_текста",
+  "UgwvCU8oMHsNaZSIQX14AaABAg": "short_non_russian_no_transcript",
+  "UgwYPSIswrtzgVaVm0J4AaABAg": "short_praise_no_transcript"
  },
  "replied": [
   {
