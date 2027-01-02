@@ -7301,7 +7301,11 @@
   "UgxkvSrWPnjROBc7mrl4AaABAg": "нет_транскрипта_короткая_похвала",
   "UgwOeGlEYTGhh53M_xl4AaABAg": "пустой_комментарий_без_транскрипта",
   "UgwHKT0KNk4q_M2wEjV4AaABAg": "нет_транскрипта_неясно_о_чем_одобрение",
-  "UgywG_n6ZNsoOKzIaw14AaABAg": "нет_текста_ролика_и_комментарий_неясный"
+  "UgywG_n6ZNsoOKzIaw14AaABAg": "нет_текста_ролика_и_комментарий_неясный",
+  "UgxnV6hRLAR1875GiO54AaABAg": "короткая_похвала",
+  "UgxOZYb4X1lb-91Nel14AaABAg": "короткая_похвала_без_текста_ролика",
+  "UgzYQfmNoLwS9GgaAy94AaABAg": "односложный_без_текста_ролика",
+  "Ugw6wkuOB674el1N_XR4AaABAg": "нет_текста_ролика_неясен_контекст"
  },
  "replied": [
   {
